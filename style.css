@@ -198,22 +198,44 @@ input {
    ========================================================= */
 .hero-track {
     position: relative;
-    width: 780px;
+    width: 760px;
+    height: 90px;
     margin: 6px auto 16px auto;
 }
 
 .track-image {
-    width: 100%;
-    height: auto;
+    width: 760px;
+    height: 90px;
     display: block;
 }
 
+/* Pure CSS Train Animation along the curved SVG path (No JavaScript) */
 .train-icon {
     position: absolute;
+    top: 0;
+    left: 0;
     width: 82px;
-    left: 59%;
-    top: 23px;
-    transform: rotate(7deg);
+    offset-path: path("M 42 54 C 220 2, 465 82, 718 38");
+    offset-anchor: 50% 85%;
+    offset-rotate: auto;
+    animation: move-train 7s ease-in-out infinite;
+}
+
+@keyframes move-train {
+    0% {
+        offset-distance: 7%;
+        opacity: 0;
+    }
+    12% {
+        opacity: 1;
+    }
+    88% {
+        opacity: 1;
+    }
+    100% {
+        offset-distance: 93%;
+        opacity: 0;
+    }
 }
 
 .search-area {
@@ -436,9 +458,12 @@ input {
 }
 
 .stop-hover-time {
-    display: block;
+    display: inline-block;
     font-size: 15px;
-    color: var(--orange);
+    color: var(--cream);
+    background-color: var(--orange);
+    padding: 1px 6px;
+    border-radius: 4px;
     text-align: center;
     opacity: 0;
     transition: opacity 0.2s ease;
@@ -578,6 +603,7 @@ input {
 
 .left-column,
 .right-column {
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 28px;
@@ -592,15 +618,27 @@ input {
 }
 
 .center-track {
-    display: flex;
-    justify-content: center;
-    margin-top: -22px;
+    position: relative;
+    width: 150px;
+    height: 490px;
+    margin: -22px auto 0 auto;
 }
 
-.center-track img {
-    width: 140px;
-    height: auto;
+.vertical-track-image {
+    width: 150px;
+    height: 490px;
     display: block;
+}
+
+.vertical-train {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 74px;
+    offset-path: path("M 38 446 C 16 330, 114 195, 106 46");
+    offset-anchor: 50% 85%;
+    offset-rotate: auto;
+    animation: move-train 7s ease-in-out infinite;
 }
 
 .white-card {
@@ -676,7 +714,7 @@ input {
 }
 
 .address-group {
-    width: 72%;
+    width: 84%;
 }
 
 .email-save-row {
@@ -758,8 +796,9 @@ input {
 
 .pay-btn {
     height: 58px;
-    width: 112%;
+    width: calc(100% + 28px);
     align-self: flex-end;
-    font-size: 30px;
+    padding: 0 24px;
+    font-size: 28px;
     gap: 10px;
 }

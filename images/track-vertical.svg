@@ -2,17 +2,4 @@
   <path d="M 38 446 C 16 330, 114 195, 106 46" stroke="#52606D" stroke-width="7" stroke-dasharray="15 15"/>
   <circle cx="106" cy="28" r="22" fill="#52606D"/>
   <circle cx="40" cy="462" r="22" fill="#52606D"/>
-  <g transform="translate(41, 250) rotate(-66) scale(0.85)">
-    <rect x="6" y="25" width="66" height="3" rx="1.5" fill="#52606D"/>
-    <circle cx="18" cy="27.5" r="3" fill="#52606D"/>
-    <circle cx="30" cy="27.5" r="3" fill="#52606D"/>
-    <circle cx="56" cy="27.5" r="3" fill="#52606D"/>
-    <circle cx="68" cy="27.5" r="3" fill="#52606D"/>
-    <path d="M4 9C4 6.8 5.8 5 8 5H58C68 5 77 11 82.5 19.5C83.8 21.5 82.4 24 80 24H8C5.8 24 4 22.2 4 20V9Z" fill="#F6F5F0"/>
-    <path d="M4 19.5H82.5C83.6 21.5 82.2 24 80 24H8C5.8 24 4 22.2 4 20V19.5Z" fill="#C8643B"/>
-    <rect x="11" y="9.5" width="12" height="6.5" rx="1.5" fill="#1B2632"/>
-    <rect x="27" y="9.5" width="12" height="6.5" rx="1.5" fill="#1B2632"/>
-    <rect x="43" y="9.5" width="12" height="6.5" rx="1.5" fill="#1B2632"/>
-    <path d="M60 9.5H64.5C69.5 9.5 74 12.5 76.8 16H60V9.5Z" fill="#1B2632"/>
-  </g>
 </svg>
