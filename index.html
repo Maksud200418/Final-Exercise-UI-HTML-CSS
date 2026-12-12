@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDTrack - Journey Search &amp; Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.svg" alt="NORDTrack logo">
+                <div>
+                    <span class="logo-dark">NORD</span><span class="logo-orange">Track</span>
+                </div>
+            </a>
+
+            <nav class="nav-steps" aria-label="Booking progress">
+                <a href="index.html" class="active-step">Search</a>
+                <a href="ticket.html">Ticket</a>
+                <a href="summary.html">Summary</a>
+            </nav>
+
+            <div class="nav-right">
+                <button type="button" class="lang-btn" aria-label="Change language">
+                    <img src="images/globe.svg" alt="Language">
+                </button>
+                <button type="button" class="login-btn">
+                    <span>Log in</span>
+                    <img src="images/user.svg" alt="Account">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Decorative Route Track & Train -->
+        <div class="hero-track">
+            <img src="images/track-horizontal.svg" alt="Train route illustration" class="track-image">
+            <img src="images/train.svg" alt="InterCity train" class="train-icon">
+        </div>
+
+        <!-- Journey Search Controls -->
+        <section class="search-area" aria-label="Journey search">
+            <div class="station-inputs">
+                <input type="text" class="station-box" value="OULU" aria-label="Origin station">
+                <button type="button" class="swap-btn" aria-label="Swap stations">
+                    <img src="images/swap.svg" alt="Swap origin and destination">
+                </button>
+                <input type="text" class="station-box" value="HELSINKI" aria-label="Destination station">
+            </div>
+
+            <div class="search-pills">
+                <div class="left-pills">
+                    <button type="button" class="pill">12/12/2026</button>
+                    <button type="button" class="pill">Return +</button>
+                </div>
+                <button type="button" class="pill">2 Adults</button>
+            </div>
+        </section>
+
+        <!-- Train Connection Results -->
+        <section class="results-section" aria-label="Available train connections">
+            <h1 class="results-title">Results</h1>
+
+            <div class="results-list">
+                <!-- Connection 1 -->
+                <div class="result-row">
+                    <div class="result-cell time-cell">
+                        <span>08:12</span>
+                        <span>&rarr;</span>
+                        <span>13:45</span>
+                    </div>
+                    <div class="result-cell">IC 22</div>
+                    <div class="result-cell">5h 33m</div>
+                    <div class="result-cell">Direct</div>
+                    <div class="book-cell">
+                        <a href="ticket.html" class="book-btn">from 35&euro;</a>
+                    </div>
+                </div>
+
+                <!-- Connection 2 -->
+                <div class="result-row">
+                    <div class="result-cell time-cell">
+                        <span>10:20</span>
+                        <span>&rarr;</span>
+                        <span>16:28</span>
+                    </div>
+                    <div class="result-cell">S 46 &gt; IC 26</div>
+                    <div class="result-cell">6h 08m</div>
+                    <div class="result-cell">1 Change</div>
+                    <div class="book-cell">
+                        <a href="ticket.html" class="book-btn">from 26&euro;</a>
+                    </div>
+                </div>
+
+                <!-- Connection 3 -->
+                <div class="result-row">
+                    <div class="result-cell time-cell">
+                        <span>13:12</span>
+                        <span>&rarr;</span>
+                        <span>18:50</span>
+                    </div>
+                    <div class="result-cell">IC 28</div>
+                    <div class="result-cell">5h 38m</div>
+                    <div class="result-cell">Direct</div>
+                    <div class="book-cell">
+                        <a href="ticket.html" class="book-btn">from 39&euro;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

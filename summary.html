@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDTrack - Booking Review</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.svg" alt="NORDTrack logo">
+                <div>
+                    <span class="logo-dark">NORD</span><span class="logo-orange">Track</span>
+                </div>
+            </a>
+
+            <nav class="nav-steps" aria-label="Booking progress">
+                <a href="index.html">Search</a>
+                <a href="ticket.html">Ticket</a>
+                <a href="summary.html" class="active-step">Summary</a>
+            </nav>
+
+            <div class="nav-right">
+                <button type="button" class="lang-btn" aria-label="Change language">
+                    <img src="images/globe.svg" alt="Language">
+                </button>
+                <button type="button" class="login-btn">
+                    <span>Log in</span>
+                    <img src="images/user.svg" alt="Account">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Page Header Row -->
+        <div class="review-header">
+            <a href="ticket.html" class="back-btn">
+                <img src="images/back-arrow.svg" alt="Back">
+                <span>Back to previous page</span>
+            </a>
+            <h1 class="review-title">Booking Review</h1>
+        </div>
+
+        <!-- 3-Column Booking Summary Grid -->
+        <div class="review-layout">
+
+            <!-- Left Column: Journey Summary + Contact Form -->
+            <div class="left-column">
+                <section class="white-card trip-box" aria-label="Selected journey details">
+                    <p class="trip-route">Oulu (08:12) &rarr; Helsinki Central (13:45)</p>
+                    <p class="trip-train">Sat, 12/12/2026 &middot; InterCity IC 22 (Direct, 5h 33m)</p>
+                    <p class="trip-ticket">Norm Ticket &mdash; Free changes &middot; Auto-assigned seats</p>
+                    <p class="trip-passengers">2xAdult = Aleksi Nieminen, Laura Nieminen</p>
+                </section>
+
+                <section class="white-card contact-box" aria-label="Passenger contact details">
+                    <h2 class="box-heading">Contact Information</h2>
+
+                    <form action="#" method="get">
+                        <div class="form-row-two">
+                            <div class="form-group">
+                                <label for="full-name">Name/Surname</label>
+                                <input type="text" id="full-name" class="text-input" value="Aleksi Nieminen">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone-number">Phone Number</label>
+                                <input type="tel" id="phone-number" class="text-input" value="+358 40 628 4910">
+                            </div>
+                        </div>
+
+                        <div class="form-group address-group">
+                            <label for="home-address">Home Address</label>
+                            <input type="text" id="home-address" class="text-input" value="Pakkahuoneenkatu 14 B, 90100 OULU">
+                        </div>
+
+                        <div class="email-save-row">
+                            <div class="form-group email-group">
+                                <label for="email-address">Email Address</label>
+                                <input type="email" id="email-address" class="text-input" value="aleksi.nieminen@example.fi">
+                            </div>
+
+                            <div class="save-actions">
+                                <label class="checkbox-row">
+                                    <input type="checkbox" name="save-contact">
+                                    <span>Save for later</span>
+                                </label>
+                                <button type="button" class="save-btn">Save Info</button>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+            </div>
+
+            <!-- Center Column: Vertical Railway Track Divider -->
+            <div class="center-track">
+                <img src="images/track-vertical.svg" alt="Vertical railway track">
+            </div>
+
+            <!-- Right Column: Price Breakdown + Payment Options + Pay CTA -->
+            <div class="right-column">
+                <section class="white-card price-box" aria-label="Price breakdown">
+                    <h2 class="box-heading">Price Breakdown</h2>
+
+                    <div class="price-line">
+                        <span class="price-label">2 x Adult Norm Ticket</span>
+                        <span class="price-value">2x45&euro;</span>
+                    </div>
+                    <div class="price-line">
+                        <span class="price-label">Auto-assigned seats</span>
+                        <span class="price-value">0.00&euro;</span>
+                    </div>
+                    <div class="price-line">
+                        <span class="price-label">Service fee</span>
+                        <span class="price-value">0.00&euro;</span>
+                    </div>
+
+                    <hr class="price-divider">
+
+                    <div class="price-total">
+                        <span>Total (incl. 10% VAT)</span>
+                        <span>90.00&euro;</span>
+                    </div>
+                </section>
+
+                <section class="white-card payment-box" aria-label="Payment method options">
+                    <h2 class="box-heading">Payment Options</h2>
+
+                    <div class="payment-list">
+                        <label class="checkbox-row">
+                            <input type="checkbox" name="apple-pay">
+                            <span>Apple Pay</span>
+                        </label>
+                        <label class="checkbox-row">
+                            <input type="checkbox" name="google-pay">
+                            <span>Google Pay</span>
+                        </label>
+                        <label class="checkbox-row">
+                            <input type="checkbox" name="card-pay" checked>
+                            <span>Credit/Debit Card</span>
+                        </label>
+                    </div>
+                </section>
+
+                <button type="button" class="pay-btn">
+                    <span>CONTINUE TO PAYMENT</span>
+                    <span>&rarr;</span>
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

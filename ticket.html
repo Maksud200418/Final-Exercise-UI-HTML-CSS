@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORDTrack - Journey Details &amp; Ticket Selection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.svg" alt="NORDTrack logo">
+                <div>
+                    <span class="logo-dark">NORD</span><span class="logo-orange">Track</span>
+                </div>
+            </a>
+
+            <nav class="nav-steps" aria-label="Booking progress">
+                <a href="index.html">Search</a>
+                <a href="ticket.html" class="active-step">Ticket</a>
+                <a href="summary.html">Summary</a>
+            </nav>
+
+            <div class="nav-right">
+                <button type="button" class="lang-btn" aria-label="Change language">
+                    <img src="images/globe.svg" alt="Language">
+                </button>
+                <button type="button" class="login-btn">
+                    <span>Log in</span>
+                    <img src="images/user.svg" alt="Account">
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Section: Back Button + Route Map on Left, Trip Details on Right -->
+        <section class="ticket-top-section" aria-label="Selected route and stops">
+            <div class="route-left-side">
+                <a href="index.html" class="back-btn">
+                    <img src="images/back-arrow.svg" alt="Back">
+                    <span>Back to previous page</span>
+                </a>
+
+                <!-- Curved Route & Stops (Hover a stop to see arrival time) -->
+                <div class="route-wrapper">
+                    <div class="station-endpoint endpoint-start">
+                        <span class="endpoint-name">Oulu</span>
+                        <div class="endpoint-circle">08:12</div>
+                    </div>
+
+                    <img src="images/track-stops.svg" alt="Curved railway route" class="stops-track">
+
+                    <div class="stop-point stop-kokkola">
+                        <span>Kokkola</span>
+                        <span class="stop-hover-time">09:58</span>
+                    </div>
+
+                    <div class="stop-point stop-seinajoki">
+                        <span class="stop-hover-time">11:02</span>
+                        <span>Sein&auml;joki</span>
+                    </div>
+
+                    <div class="stop-point stop-tampere">
+                        <span class="stop-hover-time">12:10</span>
+                        <span>Tampere</span>
+                    </div>
+
+                    <div class="stop-point stop-pasila">
+                        <span class="stop-hover-time">13:40</span>
+                        <span>Pasila</span>
+                    </div>
+
+                    <div class="station-endpoint endpoint-end">
+                        <span class="endpoint-name">Helsinki</span>
+                        <div class="endpoint-circle">13:45</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trip-summary-info">
+                <p>12/12/2026</p>
+                <p>2 Adults</p>
+                <p>Train IC 22</p>
+                <p class="no-border">Direct</p>
+            </div>
+        </section>
+
+        <!-- Ticket Options Grid -->
+        <section class="ticket-classes" aria-label="Ticket class options">
+            <!-- Option 1: Eco Class -->
+            <div class="ticket-card">
+                <div>
+                    <h2 class="card-title">Eco Class</h2>
+                    <p class="card-subtitle">Eco Seats (Auto-assigned)</p>
+                    <p class="card-rules">Non refundable, no changes</p>
+                </div>
+                <p class="card-price">35 &euro; / adult</p>
+            </div>
+
+            <!-- Option 2: Norm (Selected) -->
+            <div class="ticket-card selected-card">
+                <div class="check-badge" aria-label="Selected ticket option">&#10003;</div>
+                <div>
+                    <h2 class="card-title">Norm</h2>
+                    <p class="card-subtitle">Standard Seats (Auto-assigned)</p>
+                    <p class="card-rules">Free date &amp; time change</p>
+                </div>
+                <p class="card-price">45 &euro; / adult</p>
+            </div>
+
+            <!-- Option 3: VIP -->
+            <div class="ticket-card">
+                <div>
+                    <h2 class="card-title">VIP</h2>
+                    <p class="card-subtitle">Comfy quiet zone seat</p>
+                    <p class="card-rules">Full refund anytime<br>+ Free coffee</p>
+                </div>
+                <p class="card-price">65 &euro; / adult</p>
+            </div>
+        </section>
+
+        <!-- Total & Continue Action -->
+        <div class="bottom-bar">
+            <p class="total-price">Total 2xNorm adult = 90 &euro;</p>
+            <a href="summary.html" class="continue-btn">
+                <span>CONTINUE</span>
+                <span>&rarr;</span>
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>

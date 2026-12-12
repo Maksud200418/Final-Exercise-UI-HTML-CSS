@@ -1,0 +1,765 @@
+/* =========================================================
+   NORDTrack - Railway Ticket Booking Prototype
+   Shared Stylesheet for Page 1, Page 2, and Page 3
+   ========================================================= */
+
+/* 1. Color Variables & Base Reset */
+:root {
+    --bg-dark: #1b2632;
+    --cream: #f6f5f0;
+    --cream-hover: #e2e0d8;
+    --card-gray: #dcdcdc;
+    --card-gray-hover: #cecece;
+    --text-dark: #18222c;
+    --text-muted: #52606d;
+    --orange: #c8643b;
+    --orange-hover: #a14b28;
+    --divider: #9ea6ae;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-width: 1024px;
+    background-color: var(--bg-dark);
+    color: var(--cream);
+    font-family: "Jersey 25", sans-serif;
+    line-height: 1.3;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+
+/* 2. Top Navigation Bar (Shared across all 3 pages) */
+.navbar {
+    background-color: var(--cream);
+    color: var(--text-dark);
+    border-bottom: 1px solid var(--divider);
+}
+
+.navbar-container {
+    max-width: 1024px;
+    height: 78px;
+    margin: 0 auto;
+    padding: 0 36px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 30px;
+}
+
+.logo-link img {
+    width: 42px;
+    height: 42px;
+    display: block;
+}
+
+.logo-dark {
+    color: var(--text-dark);
+}
+
+.logo-orange {
+    color: var(--orange);
+}
+
+.nav-steps {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 30px;
+}
+
+.nav-steps a {
+    color: var(--text-muted);
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-steps a:hover {
+    background-color: var(--cream-hover);
+    color: var(--text-dark);
+}
+
+.nav-steps a.active-step {
+    color: var(--text-dark);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    height: 48px;
+}
+
+.lang-btn,
+.login-btn {
+    height: 100%;
+    background-color: transparent;
+    border: none;
+    border-left: 1px solid var(--divider);
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 0;
+    transition: background-color 0.2s ease;
+}
+
+.lang-btn {
+    padding: 0 24px;
+}
+
+.login-btn {
+    padding: 0 18px 0 24px;
+    gap: 12px;
+    font-size: 20px;
+}
+
+.lang-btn:hover,
+.login-btn:hover {
+    background-color: var(--cream-hover);
+}
+
+
+/* 3. Main Page Wrapper & Shared Controls */
+.main-content {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 28px 56px 56px 56px;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    color: var(--cream);
+    padding: 6px 12px 6px 6px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: rgba(0, 0, 0, 0.28);
+}
+
+.back-btn img {
+    width: 34px;
+    height: 34px;
+    display: block;
+}
+
+/* Primary Orange Action Buttons (Darken on Hover) */
+.book-btn,
+.continue-btn,
+.save-btn,
+.pay-btn {
+    background-color: var(--orange);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease;
+}
+
+.book-btn:hover,
+.continue-btn:hover,
+.save-btn:hover,
+.pay-btn:hover {
+    background-color: var(--orange-hover);
+}
+
+
+/* =========================================================
+   4. Page 1: Journey Search & Results (index.html)
+   ========================================================= */
+.hero-track {
+    position: relative;
+    width: 780px;
+    margin: 6px auto 16px auto;
+}
+
+.track-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.train-icon {
+    position: absolute;
+    width: 82px;
+    left: 59%;
+    top: 23px;
+    transform: rotate(7deg);
+}
+
+.search-area {
+    width: 720px;
+    margin: 0 auto 38px auto;
+}
+
+.station-inputs {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.station-box {
+    flex: 1;
+    height: 52px;
+    background-color: var(--card-gray);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 10px;
+    padding: 0 18px;
+    font-size: 26px;
+}
+
+.swap-btn {
+    width: 36px;
+    height: 36px;
+    background-color: transparent;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.swap-btn:hover {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.search-pills {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left-pills {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.pill {
+    background-color: var(--cream);
+    color: var(--text-muted);
+    border: none;
+    border-radius: 999px;
+    height: 34px;
+    min-width: 145px;
+    padding: 0 20px;
+    font-size: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.pill:hover {
+    background-color: #d6d4cb;
+    color: var(--text-dark);
+}
+
+.results-title {
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 14px;
+}
+
+.results-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.result-row {
+    background-color: var(--card-gray);
+    color: var(--text-dark);
+    height: 70px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1.5fr 1.1fr 1fr 1fr auto;
+    align-items: center;
+}
+
+.result-cell {
+    font-size: 25px;
+    text-align: center;
+    border-right: 1px solid var(--divider);
+    padding: 4px 10px;
+}
+
+.time-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.book-cell {
+    padding-left: 20px;
+}
+
+.book-btn {
+    height: 46px;
+    min-width: 132px;
+    padding: 0 22px;
+    font-size: 24px;
+}
+
+
+/* =========================================================
+   5. Page 2: Journey Details & Ticket Classes (ticket.html)
+   ========================================================= */
+.ticket-top-section {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 44px;
+}
+
+.route-left-side {
+    flex: 1;
+}
+
+.trip-summary-info {
+    text-align: center;
+    font-size: 24px;
+    min-width: 145px;
+}
+
+.trip-summary-info p {
+    padding: 3px 6px;
+    border-bottom: 1px solid var(--text-muted);
+}
+
+.trip-summary-info p.no-border {
+    border-bottom: none;
+}
+
+/* Route & Stops Visual */
+.route-wrapper {
+    position: relative;
+    width: 710px;
+    height: 115px;
+    margin-top: 18px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.station-endpoint {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    z-index: 2;
+}
+
+.endpoint-start {
+    margin-top: 22px;
+}
+
+.endpoint-end {
+    margin-top: 6px;
+}
+
+.endpoint-name {
+    font-size: 18px;
+    color: var(--cream);
+}
+
+.endpoint-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--text-muted);
+    color: var(--cream);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.stops-track {
+    position: absolute;
+    left: 42px;
+    right: 42px;
+    top: 26px;
+    width: calc(100% - 84px);
+    height: 72px;
+}
+
+.stop-point {
+    position: absolute;
+    font-size: 17px;
+    color: var(--cream);
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.stop-point:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.stop-hover-time {
+    display: block;
+    font-size: 15px;
+    color: var(--orange);
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.stop-point:hover .stop-hover-time {
+    opacity: 1;
+}
+
+.stop-kokkola {
+    left: 17%;
+    top: 62px;
+}
+
+.stop-seinajoki {
+    left: 33%;
+    top: 2px;
+}
+
+.stop-tampere {
+    left: 53%;
+    top: 16px;
+}
+
+.stop-pasila {
+    left: 73%;
+    top: 22px;
+}
+
+/* 3 Ticket Option Cards (CSS Grid) */
+.ticket-classes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 42px;
+    margin-bottom: 44px;
+}
+
+.ticket-card {
+    position: relative;
+    background-color: var(--card-gray);
+    color: var(--text-dark);
+    border-radius: 10px;
+    padding: 20px 22px;
+    min-height: 215px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 4px solid transparent;
+    transition: background-color 0.2s ease;
+}
+
+.ticket-card:hover {
+    background-color: var(--card-gray-hover);
+}
+
+.ticket-card.selected-card {
+    border-color: var(--orange);
+}
+
+.check-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--orange);
+    color: var(--cream);
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-title {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 2px;
+}
+
+.card-subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.card-rules {
+    font-size: 19px;
+    line-height: 1.25;
+}
+
+.card-price {
+    font-size: 28px;
+    margin-top: 24px;
+}
+
+.bottom-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.total-price {
+    font-size: 26px;
+}
+
+.continue-btn {
+    height: 48px;
+    padding: 0 32px;
+    font-size: 24px;
+    gap: 10px;
+}
+
+
+/* =========================================================
+   6. Page 3: Booking Summary (summary.html)
+   ========================================================= */
+.review-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.review-title {
+    font-size: 34px;
+    font-weight: normal;
+}
+
+/* 3-Column Layout: Left Info | Vertical Track | Right Payment */
+.review-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 140px 1fr;
+    align-items: start;
+    gap: 16px;
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.left-column {
+    padding-top: 16px;
+}
+
+.right-column {
+    padding-top: 16px;
+}
+
+.center-track {
+    display: flex;
+    justify-content: center;
+    margin-top: -22px;
+}
+
+.center-track img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+.white-card {
+    background-color: var(--cream);
+    color: var(--text-dark);
+    border-radius: 10px;
+    padding: 20px 22px;
+}
+
+/* Trip & Passengers Summary Card */
+.trip-box {
+    min-height: 168px;
+}
+
+.trip-route {
+    font-size: 25px;
+    margin-bottom: 4px;
+}
+
+.trip-train {
+    font-size: 21px;
+    margin-bottom: 4px;
+}
+
+.trip-ticket {
+    font-size: 18px;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.trip-passengers {
+    font-size: 19px;
+}
+
+/* Contact Information Card */
+.box-heading {
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.form-row-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.form-row-two .form-group {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    font-size: 19px;
+    color: var(--text-muted);
+}
+
+.text-input {
+    height: 36px;
+    background-color: var(--card-gray);
+    color: var(--text-muted);
+    border: none;
+    padding: 0 12px;
+    font-size: 19px;
+    width: 100%;
+}
+
+.address-group {
+    width: 72%;
+}
+
+.email-save-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.email-group {
+    width: 72%;
+    margin-bottom: 0;
+}
+
+.save-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.checkbox-row input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--text-muted);
+    cursor: pointer;
+}
+
+.save-btn {
+    height: 40px;
+    padding: 0 28px;
+    font-size: 18px;
+}
+
+/* Price Breakdown & Payment Options Cards */
+.price-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.price-label {
+    color: var(--text-muted);
+}
+
+.price-value {
+    color: var(--text-muted);
+}
+
+.price-divider {
+    border: none;
+    border-top: 1px solid var(--text-muted);
+    margin: 14px 0;
+}
+
+.price-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 21px;
+    color: var(--text-dark);
+}
+
+.payment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.pay-btn {
+    height: 58px;
+    width: 112%;
+    align-self: flex-end;
+    font-size: 30px;
+    gap: 10px;
+}
